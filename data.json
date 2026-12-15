@@ -40,6 +40,20 @@
   },
   "repos": [
     {
+      "name": "affweb",
+      "description": "Johnson 的网络备忘录 · 126.plus",
+      "url": "https://github.com/szwnba/affweb",
+      "homepage": "https://126.plus",
+      "topics": [],
+      "language": null,
+      "languages": [],
+      "stars": 83,
+      "forks": 13,
+      "pushed_at": "2026-12-15T18:14:56Z",
+      "created_at": "2022-08-25T16:37:55Z",
+      "archived": false
+    },
+    {
       "name": "ai-blog",
       "description": "全自动流水线生成的 AI 观察博客（由私有仓 wechat-article-pipeline 每日发布）",
       "url": "https://github.com/szwnba/ai-blog",
@@ -58,7 +72,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-14T10:39:55Z",
+      "pushed_at": "2026-12-15T16:52:05Z",
       "created_at": "2026-08-29T01:51:31Z",
       "archived": false
     },
@@ -77,7 +91,7 @@
       ],
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-14T10:04:31Z",
+      "pushed_at": "2026-12-15T16:07:35Z",
       "created_at": "2026-09-05T06:39:56Z",
       "archived": false
     },
@@ -104,8 +118,27 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-14T06:19:47Z",
+      "pushed_at": "2026-12-15T04:56:22Z",
       "created_at": "2026-08-16T23:33:33Z",
+      "archived": false
+    },
+    {
+      "name": "szwnba",
+      "description": "GitHub 个人主页（Profile README）",
+      "url": "https://github.com/szwnba/szwnba",
+      "homepage": "",
+      "topics": [],
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T16:45:41Z",
+      "created_at": "2024-07-20T10:27:31Z",
       "archived": false
     },
     {
@@ -131,41 +164,8 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-13T11:50:06Z",
+      "pushed_at": "2026-12-14T12:36:43Z",
       "created_at": "2026-08-17T18:30:35Z",
-      "archived": false
-    },
-    {
-      "name": "affweb",
-      "description": "Johnson 的网络备忘录 · 126.plus",
-      "url": "https://github.com/szwnba/affweb",
-      "homepage": "https://126.plus",
-      "topics": [],
-      "language": null,
-      "languages": [],
-      "stars": 83,
-      "forks": 13,
-      "pushed_at": "2026-12-13T10:04:21Z",
-      "created_at": "2022-08-25T16:37:55Z",
-      "archived": false
-    },
-    {
-      "name": "szwnba",
-      "description": "GitHub 个人主页（Profile README）",
-      "url": "https://github.com/szwnba/szwnba",
-      "homepage": "",
-      "topics": [],
-      "language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 100
-        }
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-07T10:53:52Z",
-      "created_at": "2024-07-20T10:27:31Z",
       "archived": false
     },
     {
@@ -577,5 +577,5 @@
       "archived": false
     }
   ],
-  "generated_at": "2026-12-14T12:36:42.514Z"
+  "generated_at": "2026-12-15T18:28:20.585Z"
 }
