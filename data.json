@@ -9,7 +9,7 @@
   },
   "stats": {
     "repos": 21,
-    "stars": 94,
+    "stars": 95,
     "forks": 14,
     "languages": [
       {
@@ -58,7 +58,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-19T02:00:54Z",
+      "pushed_at": "2026-12-20T01:49:49Z",
       "created_at": "2026-08-29T01:51:31Z",
       "archived": false
     },
@@ -77,7 +77,7 @@
       ],
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-19T01:28:39Z",
+      "pushed_at": "2026-12-20T01:15:48Z",
       "created_at": "2026-09-05T06:39:56Z",
       "archived": false
     },
@@ -102,10 +102,37 @@
           "pct": 0.7
         }
       ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-20T00:45:21Z",
+      "created_at": "2026-08-16T23:33:33Z",
+      "archived": false
+    },
+    {
+      "name": "szwnba.github.io",
+      "description": "个人项目介绍站 — 自动同步 GitHub 原创项目，Actions 每日更新，默认浅色/深色双主题",
+      "url": "https://github.com/szwnba/szwnba.github.io",
+      "homepage": "https://szwnba.github.io/",
+      "topics": [],
+      "language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 44.7
+        },
+        {
+          "name": "CSS",
+          "pct": 35
+        },
+        {
+          "name": "HTML",
+          "pct": 20.3
+        }
+      ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-18T23:33:19Z",
-      "created_at": "2026-08-16T23:33:33Z",
+      "pushed_at": "2026-12-19T03:58:08Z",
+      "created_at": "2026-08-17T18:30:35Z",
       "archived": false
     },
     {
@@ -141,33 +168,6 @@
       "forks": 0,
       "pushed_at": "2026-12-18T14:03:20Z",
       "created_at": "2026-09-25T01:56:32Z",
-      "archived": false
-    },
-    {
-      "name": "szwnba.github.io",
-      "description": "个人项目介绍站 — 自动同步 GitHub 原创项目，Actions 每日更新，默认浅色/深色双主题",
-      "url": "https://github.com/szwnba/szwnba.github.io",
-      "homepage": "https://szwnba.github.io/",
-      "topics": [],
-      "language": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "pct": 44.7
-        },
-        {
-          "name": "CSS",
-          "pct": 35
-        },
-        {
-          "name": "HTML",
-          "pct": 20.3
-        }
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-18T04:02:44Z",
-      "created_at": "2026-08-17T18:30:35Z",
       "archived": false
     },
     {
@@ -577,5 +577,5 @@
       "archived": false
     }
   ],
-  "generated_at": "2026-12-19T03:58:07.689Z"
+  "generated_at": "2026-12-20T03:46:41.960Z"
 }
