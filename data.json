@@ -40,29 +40,6 @@
   },
   "repos": [
     {
-      "name": "ai-blog",
-      "description": "全自动流水线生成的 AI 观察博客（由私有仓 wechat-article-pipeline 每日发布）",
-      "url": "https://github.com/szwnba/ai-blog",
-      "homepage": "https://szwnba.github.io/ai-blog/",
-      "topics": [],
-      "language": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "pct": 99.7
-        },
-        {
-          "name": "CSS",
-          "pct": 0.3
-        }
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-31T03:38:33Z",
-      "created_at": "2026-08-29T01:51:31Z",
-      "archived": false
-    },
-    {
       "name": "cyber-morning",
       "description": "赛博早安 · 每天自动生成的个人晨报:NASA 每日宇宙图 + 天气 + HackerNews + 币价 + 一首诗",
       "url": "https://github.com/szwnba/cyber-morning",
@@ -77,7 +54,7 @@
       ],
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-31T02:52:47Z",
+      "pushed_at": "2027-01-01T02:59:21Z",
       "created_at": "2026-09-05T06:39:56Z",
       "archived": false
     },
@@ -104,7 +81,7 @@
       ],
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-31T02:26:26Z",
+      "pushed_at": "2027-01-01T02:37:45Z",
       "created_at": "2026-08-16T23:33:33Z",
       "archived": false
     },
@@ -118,7 +95,7 @@
       "languages": [],
       "stars": 83,
       "forks": 13,
-      "pushed_at": "2026-12-31T00:45:45Z",
+      "pushed_at": "2026-12-31T21:56:12Z",
       "created_at": "2022-08-25T16:37:55Z",
       "archived": false
     },
@@ -145,8 +122,31 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-30T05:04:01Z",
+      "pushed_at": "2026-12-31T05:07:58Z",
       "created_at": "2026-08-17T18:30:35Z",
+      "archived": false
+    },
+    {
+      "name": "ai-blog",
+      "description": "全自动流水线生成的 AI 观察博客（由私有仓 wechat-article-pipeline 每日发布）",
+      "url": "https://github.com/szwnba/ai-blog",
+      "homepage": "https://szwnba.github.io/ai-blog/",
+      "topics": [],
+      "language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "pct": 99.7
+        },
+        {
+          "name": "CSS",
+          "pct": 0.3
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-31T03:38:33Z",
+      "created_at": "2026-08-29T01:51:31Z",
       "archived": false
     },
     {
@@ -577,5 +577,5 @@
       "archived": false
     }
   ],
-  "generated_at": "2026-12-31T05:07:57.365Z"
+  "generated_at": "2027-01-01T05:31:52.342Z"
 }
